@@ -10,7 +10,7 @@ const NoteCard = ({ note , onEdit, deleteNote}) => {
         <p className="text-gray-700 text-lg">{note.description}</p>
       </div>
       <div className="flex justify-end space-x-4 mt-6">
-        <button className="text-blue-500 hover:text-blue-700 p-2 rounded-full hover:bg-blue-50 transition"
+        <button className="text-blue-600 hover:text-blue-800 p-2 rounded-full hover:bg-blue-50 transition"
          onClick={()=> onEdit(note)}>
           <FaRegEdit size={20} />
         </button>
